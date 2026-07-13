@@ -5,11 +5,9 @@ class Solution(object):
         l = 0
         h = n-1
         while(l<=h):
-            mid_value = (l+h)//2
-            if new_nums[mid_value] == mid_value:
-                l = mid_value+1
-            elif mid_value < new_nums[mid_value]:
-                h = mid_value-1
+            mid = (l+h)//2
+            if new_nums[mid] == mid:
+                l = mid+1
             else:
-                l = mid_value+1
+                h = mid-1
         return l
